@@ -1,0 +1,1 @@
+import { create } from 'zustand'; export const useRestaurantStore = create((set) => ({ restaurants: [], selectedRestaurant: null, setRestaurants: (restaurants) => set({ restaurants }), setSelectedRestaurant: (selectedRestaurant) => set({ selectedRestaurant }) }));

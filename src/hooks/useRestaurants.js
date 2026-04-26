@@ -1,0 +1,1 @@
+import { useFetch } from './useFetch.js'; import { restaurantAPI } from '../api/restaurant.api.js'; export const useRestaurants = (page=1, city=null, search=null) => useFetch(() => restaurantAPI.list(page,20,city,search), [page,city,search]);
